@@ -6,7 +6,7 @@
 
 # https://github.com/ipfs/kubo
 %global goipath         github.com/ipfs/kubo
-Version:                0.43.1
+Version:                0.43.2
 
 %gometa -L -f
 
